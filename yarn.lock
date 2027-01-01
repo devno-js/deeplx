@@ -6,12 +6,13 @@ __metadata:
   cacheKey: 10c0
 
 "@deeplx/core@npm:^0.1.2":
-  version: 0.1.2
-  resolution: "@deeplx/core@npm:0.1.2"
+  version: 0.1.3
+  resolution: "@deeplx/core@npm:0.1.3"
   dependencies:
+    node-fetch-native: "npm:^1.6.6"
     whatlang-node: "npm:^0.1.0"
     x-fetch: "npm:^0.2.6"
-  checksum: 10c0/6f56ef6c1f36077d318367f9b81e724b0c11e6a6616710117f3d709a3d8c398ca658cc1795e29a9958b62b5ac255e58266e51bf4a5a6490309e20699138b3265
+  checksum: 10c0/522ee31684225e2c2be10d6b4c5472957b23b52e5e3b8285b1ddf3583d14da701cc2719ba5e00444ec6ff96db1df476a730b3b04df33309e77722704ac8a4498
   languageName: node
   linkType: hard
 
@@ -22,6 +23,13 @@ __metadata:
     "@deeplx/core": "npm:^0.1.2"
   languageName: unknown
   linkType: soft
+
+"node-fetch-native@npm:^1.6.6":
+  version: 1.6.7
+  resolution: "node-fetch-native@npm:1.6.7"
+  checksum: 10c0/8b748300fb053d21ca4d3db9c3ff52593d5e8f8a2d9fe90cbfad159676e324b954fdaefab46aeca007b5b9edab3d150021c4846444e4e8ab1f4e44cd3807be87
+  languageName: node
+  linkType: hard
 
 "whatlang-node-android-arm-eabi@npm:0.1.0":
   version: 0.1.0
@@ -163,8 +171,8 @@ __metadata:
   linkType: hard
 
 "x-fetch@npm:^0.2.6":
-  version: 0.2.6
-  resolution: "x-fetch@npm:0.2.6"
-  checksum: 10c0/f6510ae0b5d612fb0f5ce3f55552468d5979040f171a4e69bd718a36e741c4d8e6154697557be6e771fba3fe4467d730d50b3d87d8f70d15d92dedefa9a07fbe
+  version: 0.2.7
+  resolution: "x-fetch@npm:0.2.7"
+  checksum: 10c0/fc208faaf4125400d7f8d89efd951bdfda1df8be5d507430cda325ca5b4cd1efa0e0bc4742f8375a0975e6f49d9908d9310389b840f33b8732859ce5cbe661da
   languageName: node
   linkType: hard
